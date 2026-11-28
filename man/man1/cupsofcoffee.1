@@ -1,0 +1,29 @@
+.TH CUPSOFCOFFEE 1 "November 2026" "1.0.0" "User Commands"
+.SH NAME
+cupsofcoffee \- print a counter of cups of coffee or tea over time
+.SH SYNOPSIS
+.B cupsofcoffee
+[\fB\-t\fR \fICZAS\fR]
+[\fB\-uk\fR]
+[\fB\-l\fR \fILICZBA\fR]
+[\fB\-ra\fR \fILICZBA\fR]
+[\fB\-cp\fR \fISTRING\fR]
+.SH DESCRIPTION
+.B cupsofcoffee
+prints lines counting cups consumed at a fixed interval (default: 1 second).
+.SH OPTIONS
+.TP
+.BR \-t " " \fICZAS\fR
+Interval in seconds between outputs (default: 1.0).
+.TP
+.BR \-uk
+Change ending to \fIcups of tea mate.\fR
+.TP
+.BR \-l " " \fILICZBA\fR
+Stop when counter reaches \fILICZBA\fR.
+.TP
+.BR \-ra " " \fILICZBA\fR
+Reset counter to 0 when it reaches \fILICZBA\fR.
+.TP
+.BR \-cp " " \fISTRING\fR
+Custom template string using \fI!num\fR as placeholder.

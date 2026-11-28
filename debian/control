@@ -1,0 +1,10 @@
+Package: cupsofcoffee
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.8)
+Maintainer: Local User <user@localhost>
+Description: Periodic counter command for cups of coffee or tea
+ Prints a periodic counter line to standard output with options for
+ interval, UK tea mode, limit, reset threshold, and custom template.
